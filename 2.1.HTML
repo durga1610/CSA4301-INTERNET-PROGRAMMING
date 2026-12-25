@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LensCraft Studio | Professional Photography</title>
+  <!-- 1. External CSS -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- 2. Embedded (Internal) CSS -->
+  <style>
+    header {
+      background-color: #1a1a1a;
+      color: #ffffff; /* Inherited by child text elements inside header */
+      padding: 24px;
+      text-align: center;
+    }
+    /* Overrides external .caption due to source order (Cascade) */
+    .caption {
+      color: #2c6e49;
+      font-style: italic;
+    }
+    /* Lower specificity than #featured-title, so #featured-title wins */
+    .highlight-heading {
+      color: #888888;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 style="color: #f4c430;">LensCraft Studio</h1> <!-- 3. Inline CSS -->
+    <p>Capturing Timeless Portraits &amp; Wedding Stories</p>
+  </header>
+  <main>
+    <section class="gallery-card">
+      <h2 id="featured-title" class="highlight-heading">Golden Hour Portraits</h2>
+      <p class="caption">Shot on 85mm f/1.4 at Marina Beach, Chennai.</p>
+      <!-- Inline CSS overrides external & embedded rules -->
+      <p class="caption" style="color: #c1121f; font-weight: bold;">
+        Winter Wedding Bookings: Only 2 Slots Remaining!
+      </p>
+    </section>
+  </main>
+</body>
+</html>
