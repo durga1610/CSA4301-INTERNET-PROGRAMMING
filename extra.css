@@ -1,0 +1,19 @@
+/* Additional External CSS */
+
+h1 {
+    color: purple;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: yellow;
+}
